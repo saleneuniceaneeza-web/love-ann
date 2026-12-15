@@ -13,32 +13,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (!grid) return;
 
-  // Clear old content.
-  grid.innerHTML = '';
-
-  // Separate all messages from all photos.
-  const messages = memories.filter(item => item.message && item.message.trim());
+  // Separate letters and photos.
+  const letters = memories.filter(item => item.message && item.message.trim());
   const photos = memories.filter(item => item.photo);
 
-  // Create the letter section automatically.
-  // This means you do NOT need to edit scrapbook.html.
+  // Create the letter section BEFORE the photo gallery.
   const memorySection = grid.closest('.memory-section');
 
   if (memorySection) {
-    const oldLetter = document.getElementById('letter-section');
-    if (oldLetter) oldLetter.remove();
-
     const letterSection = document.createElement('section');
     letterSection.className = 'letter-section section-wrap';
     letterSection.id = 'letter-section';
 
-    const heading = document.createElement('h2');
-    heading.textContent = 'A letter from the heart';
+    const heading = document.createElement('div');
+    heading.className = 'letter-heading';
+    heading.innerHTML = `
+      <p class="eyebrow">Words from the heart</p>
+      <h2>A little letter <em>for you.</em></h2>
+    `;
 
     const letterCard = document.createElement('div');
     letterCard.className = 'letter-card';
 
-    messages.forEach(item => {
+    letters.forEach(item => {
       const message = document.createElement('div');
       message.className = 'letter-message';
 
@@ -61,14 +58,21 @@ document.addEventListener('DOMContentLoaded', () => {
     letterSection.appendChild(heading);
     letterSection.appendChild(letterCard);
 
+    // Avoid duplicate letter sections.
+    const oldLetter = document.getElementById('letter-section');
+    if (oldLetter) oldLetter.remove();
+
     memorySection.parentNode.insertBefore(letterSection, memorySection);
   }
 
-  // Display photos together AFTER the letter.
+  // Display ONLY photos in the photo gallery.
+  grid.innerHTML = '';
+
   photos.forEach((item, index) => {
     const card = document.createElement('article');
     card.className = 'memory-card';
     card.id = `memory-${index + 1}`;
+    card.style.animationDelay = `${Math.min(index * 70, 500)}ms`;
 
     const tape = document.createElement('span');
     tape.className = 'memory-tape';
@@ -78,14 +82,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const image = document.createElement('img');
     image.className = 'memory-photo';
     image.src = item.photo;
-    image.alt = item.photoAlt || `A memory shared by ${item.name || 'a friend'}`;
+    image.alt = item.photoAlt || 'A special memory';
     image.loading = 'lazy';
 
     image.onerror = () => {
-      const placeholder = document.createElement('div');
-      placeholder.className = 'memory-photo-placeholder';
-      placeholder.textContent = '♡';
-      image.replaceWith(placeholder);
+      image.alt = 'Photo could not be loaded';
     };
 
     card.appendChild(image);
@@ -95,42 +96,39 @@ document.addEventListener('DOMContentLoaded', () => {
     caption.textContent = `memory ${index + 1}`;
     card.appendChild(caption);
 
+    card.appendChild(document.createElement('span'));
     grid.appendChild(card);
   });
 
-  // Update the memory count.
-  if (count) {
-    count.textContent = String(photos.length);
-  }
+  // Update memory count.
+  if (count) count.textContent = String(photos.length);
 
-  // Empty scrapbook message.
-  if (empty) {
-    empty.hidden = memories.length > 0;
-  }
+  if (empty) empty.hidden = memories.length > 0;
 
-  // Contributors list.
+  // Update contributors.
+  const contributors = [
+    ...new Set(memories.map(item => item.name).filter(Boolean))
+  ];
+
   if (namesList) {
     namesList.innerHTML = '';
-
-    const contributors = [
-      ...new Set(memories.map(item => item.name).filter(Boolean))
-    ];
 
     contributors.forEach(name => {
       const li = document.createElement('li');
       li.textContent = name;
       namesList.appendChild(li);
     });
-
-    if (noNames) {
-      noNames.hidden = contributors.length > 0;
-    }
   }
+
+  if (noNames) noNames.hidden = contributors.length > 0;
 
   // Random photo button.
   if (randomButton) {
     randomButton.addEventListener('click', () => {
-      if (!photos.length) return;
+      if (!photos.length) {
+        if (empty) empty.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
 
       const index = Math.floor(Math.random() * photos.length);
       const target = document.getElementById(`memory-${index + 1}`);
@@ -140,15 +138,6 @@ document.addEventListener('DOMContentLoaded', () => {
           behavior: 'smooth',
           block: 'center'
         });
-
-        target.animate(
-          [
-            { outline: '0 solid rgba(112,153,190,0)' },
-            { outline: '5px solid rgba(112,153,190,.34)' },
-            { outline: '0 solid rgba(112,153,190,0)' }
-          ],
-          { duration: 900 }
-        );
       }
     });
   }
