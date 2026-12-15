@@ -1,6 +1,8 @@
+
 window.SCRAPBOOK_MEMORIES = [
   {
     name: "naning",
+
     message: `hi love, happy 20th birthday! :)
 
 im so blessed to have u as my girlfriend. love, i am so grateful for the love, patience, and all the things uu do that make me feel so sooo loved.
@@ -13,23 +15,23 @@ siguro one thing na magiging favorite ko sa mga ginagawa mo sakin (bukod sa kiss
 
 love, i also want u to know how proud i am of you. i see how much effort u put into the things u do, and i hope u know that your efforts never go unnoticed. i hope u continue to see how amazing u are, just as i see u. i pray that u find peace and love in Him, and u find kisses and hugs in me HAHAHHAHA eme. kidding aside, i pray na mas mag-excel ka pa lalo sa acads, and may He grant the desires of your heart according to His will. i hope you find happiness even in the smallest things, and i hope you never forget how loved and appreciated you are.
 
-happy birthday, my anneng. i love u, and your cats too: carrot, cali, putot, dam, and binky! ♡
+happy birthday, my anneng. i love u, and your cats too: carrot, cali, putot, dam, and binky! ♡`,
 
-favorite memory:
-fave memory ko with u mahal is ung hirap na hirap tayo mag book sa moveit and joyride sa SM marilao. so daming aberya non. we walked pa sa another exit ng mall kasi sarado na pala ung gate na pinuntahan natin. tapos pagdating pa ron, umulan pa ng so lakas TT grabe na ang aberya sa date na yaench`,
-    photo: "assets/IMG_20261216_033129.jpg",
-    photoAlt: "A memory of Ann and naning"
-  },
-  {
-    name: "naning",
-    message: "",
-    photo: "assets/IMG_20261216_041500.jpg",
-    photoAlt: "A photo of Ann and naning"
-  },
-  {
-    name: "naning",
-    message: "",
-    photo: "assets/Screenshot_2026-12-16-03-29-55-09_1c337646f29875672b5a61192b9010f9.jpg",
-    photoAlt: "A photo of Ann and naning"
+    favoriteMemory: `fave memory ko with u mahal is ung hirap na hirap tayo mag book sa moveit and joyride sa SM marilao. so daming aberya non. we walked pa sa another exit ng mall kasi sarado na pala ung gate na pinuntahan natin. tapos pagdating pa ron, umulan pa ng so lakas TT grabe na ang aberya sa date na yaench`,
+
+    photos: [
+      {
+        src: "assets/IMG_20261216_033129.jpg",
+        alt: "A memory of Ann and naning"
+      },
+      {
+        src: "assets/IMG_20261216_041500.jpg",
+        alt: "A photo of Ann and naning"
+      },
+      {
+        src: "assets/Screenshot_2026-12-16-03-29-55-09_1c337646f29875672b5a61192b9010f9.jpg",
+        alt: "A photo of Ann and naning"
+      }
+    ]
   }
 ];
