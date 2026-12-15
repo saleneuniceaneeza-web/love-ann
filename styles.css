@@ -43,3 +43,44 @@
     padding: 20px;
   }
 }
+
+/* Separate letter section */
+.letter-section {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.letter-heading {
+  margin-bottom: 28px;
+}
+
+.letter-card {
+  background: #fff;
+  border: 1px solid #dce6ef;
+  border-radius: 12px;
+  padding: clamp(24px, 5vw, 48px);
+  box-shadow: 0 12px 35px rgba(35, 62, 88, 0.08);
+  line-height: 1.9;
+}
+
+.letter-message + .letter-message {
+  border-top: 1px solid #e5edf4;
+  margin-top: 30px;
+  padding-top: 25px;
+}
+
+.letter-message p {
+  margin: 0 0 18px;
+  white-space: pre-wrap;
+}
+
+.letter-message .memory-author {
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  color: #597895;
+  margin-top: 20px;
+}
+
+.letter-section + .memory-section {
+  padding-top: 20px;
+}
