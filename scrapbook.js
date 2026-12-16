@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
 
-  // Remove previous generated letter section.
+  // Remove previously generated letter section.
   document.getElementById("letter-section")?.remove();
 
   grid.innerHTML = "";
@@ -26,12 +26,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (empty) empty.hidden = true;
 
-  // Collect all letters.
+  // Collect letters.
   const letters = memories.filter(item =>
     typeof item.message === "string" && item.message.trim()
   );
 
-  // Collect photos from either supported data format.
+  // Collect photos.
   const photos = memories.flatMap(item => {
     if (Array.isArray(item.photos)) {
       return item.photos.map(photo =>
@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
       : [];
   });
 
-  // Build the letter section.
+  // Build the letters section.
   if (letters.length) {
     const section = document.createElement("section");
     section.id = "letter-section";
@@ -82,12 +82,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const signature = document.createElement("p");
       signature.className = "letter-signature";
       signature.textContent = `with love, ${item.name || "a friend"} ♡`;
-      card.appendChild(signature);
 
+      card.appendChild(signature);
       section.appendChild(card);
     });
 
-    // Place the letter BEFORE the photo gallery.
     const memorySection = grid.closest(".memory-section");
 
     if (memorySection) {
@@ -122,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Update photo count.
   if (count) count.textContent = photos.length;
 
-  // Contributors.
+  // Update contributor list.
   const contributors = [
     ...new Set(memories.map(item => item.name).filter(Boolean))
   ];
@@ -147,20 +146,25 @@ document.addEventListener("DOMContentLoaded", () => {
   if (randomButton) {
     randomButton.addEventListener("click", () => {
       const cards = grid.querySelectorAll(".memory-card");
+
       if (!cards.length) return;
 
       cards[Math.floor(Math.random() * cards.length)]
-        .scrollIntoView({ behavior: "smooth", block: "center" });
+        .scrollIntoView({
+          behavior: "smooth",
+          block: "center"
+        });
     });
   }
 
-  // YouTube music.
+  // YOUTUBE BACKGROUND MUSIC.
   const videoId = "Sf0c0tWi7oQ";
+
   const musicPanel = document.getElementById("youtube-music-panel");
   const musicToggle = document.getElementById("music-toggle");
   const musicLabel = document.getElementById("music-label");
 
-  let player;
+  let player = null;
   let apiLoading = false;
   let shouldPlay = false;
 
@@ -174,24 +178,37 @@ document.addEventListener("DOMContentLoaded", () => {
   function createPlayer() {
     if (player || !window.YT || !window.YT.Player) return;
 
-    player = new YT.Player("youtube-player", {
+    player = new window.YT.Player("youtube-player", {
       width: "200",
       height: "200",
-      videoId,
-      playerVars: { playsinline: 1, controls: 1, rel: 0 },
+      videoId: videoId,
+
+      playerVars: {
+        playsinline: 1,
+        controls: 1,
+        rel: 0
+      },
+
       events: {
         onReady: event => {
-          if (shouldPlay) event.target.playVideo();
+          if (shouldPlay) {
+            event.target.playVideo();
+          }
         },
+
         onStateChange: event => {
-          if (event.data === YT.PlayerState.PLAYING) {
+          if (event.data === window.YT.PlayerState.PLAYING) {
             setMusicState(true);
           } else if (
-            event.data === YT.PlayerState.PAUSED ||
-            event.data === YT.PlayerState.ENDED
+            event.data === window.YT.PlayerState.PAUSED ||
+            event.data === window.YT.PlayerState.ENDED
           ) {
             setMusicState(false);
           }
+        },
+
+        onError: event => {
+          console.error("YouTube player error:", event.data);
         }
       }
     });
@@ -206,11 +223,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (apiLoading) return;
 
     apiLoading = true;
-    window.onYouTubeIframeAPIReady = createPlayer;
+
+    window.onYouTubeIframeAPIReady = () => {
+      createPlayer();
+    };
 
     const script = document.createElement("script");
     script.src = "https://www.youtube.com/iframe_api";
     script.async = true;
+
     document.head.appendChild(script);
   }
 
@@ -218,16 +239,23 @@ document.addEventListener("DOMContentLoaded", () => {
     musicToggle.addEventListener("click", () => {
       shouldPlay = !shouldPlay;
 
-      if (musicPanel) musicPanel.hidden = !shouldPlay;
+      if (musicPanel) {
+        musicPanel.hidden = !shouldPlay;
+      }
 
       if (shouldPlay) {
         loadYouTube();
-        if (player) player.playVideo();
-      } else if (player) {
-        player.pauseVideo();
-      }
 
-      setMusicState(shouldPlay);
+        if (player) {
+          player.playVideo();
+        }
+      } else {
+        if (player) {
+          player.pauseVideo();
+        }
+
+        setMusicState(false);
+      }
     });
   }
 });
