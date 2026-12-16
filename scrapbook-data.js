@@ -59,6 +59,52 @@ happy birthday pre, ann !`,
   },
 
   {
+  name: "Aheb",
+  message: `happy birthday, bro 😎 alam mo na yan te 🍻 mazeyowwww`,
+  favoriteMemory: `miming and all da chikahans`,
+  photos: []
+},
+{
+  name: "burnout",
+  message: `Happy birthday cess!! I miss you. I am so glad that you get to be part ng life ko in someways, I hope u know how much u meant to me, grabe parang kailan lang we get to see each other in any moment, ngayon we are desperate to get together (busy sched asf), you deserved every little things that comes in your way so thankyou. Every special moments that we get to be both in it, has a special place im my heartu, enjoy your day iyo lahat yan lol. one last thing I am so glad na you found your one, you guys are both lucky to have each other^^. Unexpected friendship really comes in our way, saeng-il chukahae cessa. cheers to more hangout w yah, cheers to mbtc lmao. ily my forever burnout buddy (⁠つ⁠≧⁠▽⁠≦⁠)⁠つ.`,
+  favoriteMemory: `My fav memory w Ann would be the task na we're both unsure on doing, but instead nagawa natin without hesitation and for me that's the reason why we have thiz friendship in someways. also the moment when I received a handwritten letter from you, I won't ever forget the effort you pull just to put ur heart on it so thankyouuu. Lastly would probably be, when I get to chitchat nonsense story w you, especially how strict my papa is lmao thank u for always being all ears sa mga time na yun. so yuh a lot of fav momentum with you, I just can't put all here even when I can haha dami kase bro saan nalang ako dalahin nyan, btw thankyouu. Happy Ann's day!!`,
+  photos: [
+    { src: "assets/inbound1294114453276468343 - Shai Nvn.jpg", alt: "Photo from burnout" },
+    { src: "assets/inbound1528797030399875620 - Shai Nvn.jpg", alt: "Photo from burnout" },
+    { src: "assets/inbound6115650979632735901 - Shai Nvn.jpg", alt: "Photo from burnout" }
+  ]
+},
+{
+  name: "my uhaw buddy",
+  message: `Happy Happy Birthday, Cess!! I’m very glad to have you as a friend and of course very glad to be a part of your circle. I want you to know na I am proud of you and your recent achievements in life. Continue doing what you love and dapat ikaw ay wapakels lang sa mga taong wala namang magandang nasasabi about you. Be yourself lang and huwag ka mananapak ng ibang tao ✌️
+
+Happy Birthday, to my Uhaw Buddy!! Sana ikaw ay nakainom na at well hydrated 😉`,
+  favoriteMemory: `My favorite memory with uuuu ay nung nakikinig tayo sa Uhaw by Dilaw HAHAHAAHAHHAH gusto ko ‘yung nagsasabay pa tayo sa lyrics NA PARA BANG?!`,
+  photos: [
+    { src: "assets/IMG_3635 - mcclivey.jpeg", alt: "Photo from my uhaw buddy" }
+  ]
+},
+{
+  name: "Lasing ako",
+  message: `Happy birthday, Ann! Sana happy ang araw mo ngayon dahil alam kong may nagpapasaya na sa’yo araw-araw, ik na we’re not really close pero I’m very grateful and thankful that i met u and sana aralin mo rin ‘yung mundo pre! anw, I wish you a happy birthday and a good health, I hope na hipuin ni God ang puso mo to do good things and to do ur best sa acads man ‘yan or sa kahit saan. I hope that you will always be loved, I know how talented u are kasi “kebishedo ko na”, de kidding aside pero always be passionate lang at sana magkaroon na ng tunog ‘yung tawa mo HAHAHAHAHAH. Kasi u always remind me of my great grandfather eh, lagi rin siyang tumatawa ta’s alam mo sabi ng lolo ko? “Apo ‘pag tumingin siya iba, tumingin ka rin sa iba. Dito ang tingin, dito dito ang tingin.” Happy Birthday, Ann!!! Enjoy ur day and God Bless you!!`,
+  favoriteMemory: `practice ng posporo jingle ta’s kinakapa ko ‘yung beat sa beatbox ko`,
+  photos: [
+    { src: "assets/7f4a8cc4c5212b857fe386a59aece7a7 - Kernel Cuarte.jpeg", alt: "Photo from Lasing ako" },
+    { src: "assets/IMG_1671 - Kernel Cuarte.jpeg", alt: "Photo from Lasing ako" }
+  ]
+},
+{
+  name: "Mae",
+  message: `Happiest birthday, pre! palagi lang akong nandito para sayo and yung pinaka magagawa ko for u is maipag-pray ka palagi kay Lord 🤗 yun lang mwhehehe, and may you always find a reason to smile every day. loveee u so much, preee! 🫶🏻`,
+  favoriteMemory: `ano ba WHAHAHAHAH siguro yung nandun kami sa bahay nila Clowi kasi gumawa kami ng proj sa strama. Ansaya lang nung nandun kami sa parang kariton ata un 😭 ang saya lang na kalaro namin nila Ann yung bata dun kasi parang bumalik din kami sa pagkabata mwhehehe`,
+  photos: [
+    { src: "assets/IMG_20261216_195648_749 - amper princess.jpg", alt: "Photo from Mae" },
+    { src: "assets/IMG_20261216_195800_145 - amper princess.jpg", alt: "Photo from Mae" },
+    { src: "assets/received_4348253882118664 - amper princess.jpeg", alt: "Photo from Mae" }
+  ]
+},
+  
+  {
     name: "naning",
 
     message: `hi love, happy 20th birthday! :)
