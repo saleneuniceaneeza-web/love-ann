@@ -155,7 +155,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // YouTube music.
-  const videoId = "F7A3bPg1lJ4";
+  const videoId = "Sf0c0tWi7oQ";
   const musicPanel = document.getElementById("youtube-music-panel");
   const musicToggle = document.getElementById("music-toggle");
   const musicLabel = document.getElementById("music-label");
