@@ -27,7 +27,7 @@ window.SCRAPBOOK_MEMORIES = [
 The counter, contributor list, polaroid-style cards, and random-memory button update from this data automatically. The form does not collect voice notes; this site does not store submissions.
 
 ## Music
-The scrapbook music button uses the YouTube video you provided: https://youtu.be/F7A3bPg1lJ4?si=U5_rlSdB1zl4P1yQ. Music is off by default and starts only after the visitor presses the button. The YouTube player remains visible while active and includes YouTube's playback controls.
+The scrapbook music button uses the YouTube video you provided:https://youtu.be/Sf0c0tWi7oQ?si=eCGE7QPXcjBhWr-6. Music is off by default and starts only after the visitor presses the button. The YouTube player remains visible while active and includes YouTube's playback controls.
 
 ## Publish with GitHub Pages
 In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. GitHub Pages will publish `index.html` as the home page. The scrapbook URL will be `https://saleneuniceaneeza-web.github.io/love-ann/scrapbook.html` once Pages is enabled.
