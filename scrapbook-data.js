@@ -103,6 +103,57 @@ Happy Birthday, to my Uhaw Buddy!! Sana ikaw ay nakainom na at well hydrated �
     { src: "assets/received_4348253882118664 - amper princess.jpeg", alt: "Photo from Mae" }
   ]
 },
+
+{
+  name: "dimeymey",
+  message: `Hello bff ko, hindi to formal message bakit ba bahala ka dyan.
+
+Happy birthday bff ko, matanda kana. So kelan natin itutuloy yung café, next yr na talaga? Baka ma-suntok na kita no. Puro kayo cancel sapakin kita sa personal te. Kidding aside biefef.
+
+Happy birthday cess, bragaydo, ann na walang E. Thankyou for being my friend te kasi alam ko rin naman na nagpapasalamat ka na naging kaibigan mo ko maganda no HAHAHHAHAHA (wag ka sana ma cornyhan kasi masusuntok talaga kita tandaan mo yan). Thankyou sa palaging pakikinig sa chikas ko ka dramahan ko sa buhay pero lam mo naman yan kung gaano ka kahalaga sakin, Tunay ka nga debaa (tamad ka naman mag reply pag sa chat so bakit pa kita kakausapin sa chat). Super thankful ako na naging ka-close kita, kaibigan, bff, tropa kasi ang sarap mo kasama sa totoo lang, ikaw yung kaibigan na supportive sa kalokohan de joke sa lahat talaga paano ko ba to ieexpress HAHAHHAHAHHAHA kasi naman e. Basta thankful ako sayo. You know naman nung time na super lugmok ako sa mga nalaman ko abt sa iba sa sinasabi sakin, ikaw yung nandyan for me diba, and ikaw rin yung kauna-unahang nag bigay sakin ng hand letter nakakainis ka naman, pangarap ko lang yun tinupad mo sapakin ko mukha mo. No drama na to bragaydo ha, mahal kita. Happy birthday cess, enjoy your birthday and your lovelifeee`,
+  favoriteMemory: `Marami, lahat fav ko kasi masaya ka kasama. (yung nag away siguro tayo dahil na-late tayo ng pasa ng documentary HAHAHHAHAHA 1st away natin yun ha)`,
+  photos: [
+    { src: "assets/inbound2654975513157181797 - DIMAYMAY RENCHELLE NOTA.jpg", alt: "Photo from dimeymey" },
+    { src: "assets/inbound6214283323910947296 - DIMAYMAY RENCHELLE NOTA.heic", alt: "Photo from dimeymey" },
+    { src: "assets/inbound7373867192279818288 - DIMAYMAY RENCHELLE NOTA.png", alt: "Photo from dimeymey" }
+  ]
+},
+{
+  name: "SHAYYYYYY",
+  message: `happiest birthday to my best friend, rant buddy, te, cess, bragado, ann, sister ann!!!
+
+First and foremost, I’m so grateful for all the random kwentos, laughs, memories, and even the simplest moments we've shared. thank you for always listening to my chika and rants sa life te, lam mo yan te since shs and hanggang ngayon kahit bihira na lang us mag-usap and magkita. Nandito lang ako palagi for u te if need mo ng makakausap kapag pressured ka sa college or even sa buhay, kapag nahihiya ka mag raise hand kahit tama naman sagot 😡 HAHAHQUAJAHAHAJAJAJJAA pero ayun te, nandito lang ako palagi for u at sana nga hindi ka na nahihiya no ‼️
+
+I hope you’ll always be surrounded by love and happiness that you deserve te. sana masaya ka, sana masaya ang puso mo at sana palagi kayong masaya ni anz, sana rin makita ko na siya te!!! masaya ako para sa inyo te!!! you deserve the best kind of love and care teee 🥺 stay strong sa inyo te, and I really hope you two end up together!
+
+I’m so happy and proud that you found such a genuine and good circle of friends in college, te. sana huwag mo me kalimutan te baka kasi iba na humor mo 😭 HAJAHAHAHAJAJJAJAJAJA VERYY OAAA????
+
+As you entering your twenties, I hope this chapter brings you so much happiness, genuine love, beautiful opportunities, good people to surround you, and memories that you will cherish forever tee. may bff na akong bente te 😭 hindi ka na teen teehhh HAHAUQHAHAHAHAHA
+
+wag mo ako kalimutan haaaa????
+
+you’ve been one of the most constant people I’ve ever had, and I’ll always be grateful for that. happy happy birthday, sister ann!!!! miss uu & love u te! 🎂💗
+
+Love,
+
+SHAYYYYYYYYYYYYYY`,
+  favoriteMemory: `LAHAT, AS IN, LIKE LEGIT HQHQUAHAHHAHAJAHHAAH PERO PINAKA FAV KO YUNG PERFORMANCE NUNG SHS WITH FLASH PAAAA LIKE TAYONG DALAWA PA TALAGA DOON NO HAHAHAUHAAHHAHAHAHAHAHAHAHAH ALAM MO YAN TEEE AT LAHAT NG CHICKAHAN NATIN EVERY TIME NA NAMIMISS NATIN SHS ☹️☹️☹️`,
+  photos: [
+    { src: "assets/IMG_3350 - AGUINALDO, SHAYRA EUNICE S..jpeg", alt: "Photo from SHAYYYYYY" },
+    { src: "assets/IMG_3351 - AGUINALDO, SHAYRA EUNICE S..jpeg", alt: "Photo from SHAYYYYYY" },
+    { src: "assets/IMG_7833 - AGUINALDO, SHAYRA EUNICE S..jpeg", alt: "Photo from SHAYYYYYY" }
+  ]
+},
+{
+  name: "rhiane",
+  message: `Happiest birthday, cess!! Wishing you all the happiness and love you deserve. I am always grateful for our friendship. Enjoy your special daayyy, bebe. I love uuu so muchh mwa. 😚🥰`,
+  favoriteMemory: `Core memory yung grade 7 kami tapos nakaaway niya yung ibang friends namin HAHAHAHAHAHAHA tapos parang ilan kasi sila nun na may sama ng loob kay cess so nakikita ko naleleft out na siya, kaya lagi na kami magkasama nung time na yun 😭😭🙏🏻🙏🏻🙏🏻🙏🏻 dahil din dun kaya kami naging mas close paaa. Also, nung bday celeb ni clive, after namin kumain naglakad-lakad kami tapos pumunta kami sa park ata yun then dun namin inayos yung mga ambagan HAHAHAHAHHAHAHA LALAAA ang lt kasi sobrang gulong-gulo kami bakit may sobra pang pera tapos kami ni cess sinasabi namin baka sa amin talaga yung sobra doon 😭😭😭sobrang di talaga kami makahinga kakatawa nun. Ayunnn laangg! Love u, cess 😁`,
+  photos: [
+    { src: "assets/IMG_20260719_122900_003 - Rhiane Havana.jpg", alt: "Photo from rhiane" },
+    { src: "assets/IMG_20260719_123023_667 - Rhiane Havana.jpg", alt: "Photo from rhiane" },
+    { src: "assets/IMG_20260719_195147 - Rhiane Havana.jpg", alt: "Photo from rhiane" }
+  ]
+},
   
   {
     name: "naning",
