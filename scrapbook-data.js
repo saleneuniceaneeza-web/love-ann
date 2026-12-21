@@ -154,6 +154,97 @@ SHAYYYYYYYYYYYYYY`,
     { src: "assets/IMG_20260719_195147 - Rhiane Havana.jpg", alt: "Photo from rhiane" }
   ]
 },
+
+{
+  name: "lessi",
+  message: `hi, bebe! happiest birthday. i hope to see u soon naaaa ily always! thank u for being my constant since jhs and i hope na you’ll achieve all of your dreams pa and good luck to ur new journey in life!!`,
+  favoriteMemory: `di ko alam pero akala ko talaga mean girl sya nung g7`,
+  photos: []
+},
+{
+  name: "yui",
+  message: `happy 20th birthday, feline fanatics !! 💙
+
+’di ko alam kung paano ko ‘to sisimulan pre gagi (im so bad at writing bday greetings) charot. wish q lang sa bday mo pre, is for u to be able to express yourself freely, esp inside your own home : )
+
+idk if ganoon pa rin si tita, kagaya ng naikwento mo noon, but I’m still hoping na mag bukas ang puso’t isip nya regarding sa kung ano ang sexuality ninyo ni ate pat. ewan ‘di ko na alam sinasabi ko pre, basta I just wish na sana soon, matanggap nya na kung sino talaga kayo. para maipakilala mo na rin si anz kay tita yieee
+
+ayornch, u alr know the rest pre. di na para mag pasalamat pa ‘ko dito dahil naging mabuti at masama kang impluwensya sakin lamonayan. labyu pre ! enjoy your 20th birthdaaay 💙💙🤪`,
+  favoriteMemory: `hmm… cguro one of my best memories is yung nagbigayan tayo ng bday gifts. na-shock lang din ak kasi u’re so generous when it comes to giving gifts pre.. I'm soo hapi rin that time kasi I got to give u guys gifts na di talaga tinipid hehe. basta pre.`,
+  photos: [
+    { src: "assets/533dfe113dd6bc300856fd166589849e - clouie bataan.jpeg", alt: "Photo from yui" },
+    { src: "assets/4936c82aeb9f66449a35b7cf44b28ef4 - clouie bataan.jpeg", alt: "Photo from yui" },
+    { src: "assets/c4dd35e6cd1ffd05287d2f14245c45dc - clouie bataan.jpeg", alt: "Photo from yui" }
+  ]
+},
+{
+  name: "ami",
+  message: `cess, my dearest friend.. hahauahaha !! ‘di ko ‘to usually ginagawa so bear with my cringiness…
+
+i still remember how we became close nung g7. u and me sa tryc ni kuya dani (ew). witness talaga ng lahat yung tricycle ni kuya dani. the convos and the bond we made inside are something i’d keep forever. and although i can’t remember most of the conversations we had back then, i’m sure all of them helped me in some ways during gr7.
+
+i’m really glad we got to meet each other and build a friendship that lasted this long. looking back, ‘di ko talaga inexpect ‘to bes !!
+
+thank you for being part of my life, cess. i hope you know how much i appreciate you, even if i don’t always say it. i’m always rooting for you, and i hope life continues to be kind to you. no matter where life takes us:)
+
+love u always !!`,
+  favoriteMemory: `nagkatampuhan way back g7 and it was my fault pero she dealt w it na parang wala lang pero lowk alam kong inis sa akin HAUAHWJAJAJAJAHAH`,
+  photos: [
+    { src: "assets/IMG_1936 - Amidala Bernante.jpeg", alt: "Photo from ami" }
+  ]
+},
+{
+  name: "rion",
+  message: `happy birthday, cess! i’m glad we stayed friends and we appreciate you for always being there. nandito lang kami lagi for you, we will always support you along the way. ilyyy`,
+  favoriteMemory: `everything kasi si cess sobrang effortlessly funny so ang saya niya talaga kasama 🥺🫶🏼`,
+  photos: [
+    { src: "assets/IMG_4081 - Rion Maui Faustino.png", alt: "Photo from rion" },
+    { src: "assets/IMG_4082 - Rion Maui Faustino.jpeg", alt: "Photo from rion" }
+  ]
+},
+{
+  name: "mics",
+  message: `hi cess, it's me mics and i greet you the happiest birthday!
+
+it's been a while since the last time we saw each other and nawalan na rin tayo ng comms, but i hope you never thought na i'm mad at you or anything.
+
+you've been one of the people who knew me during my younger years, and i don't think i've ever properly expressed how grateful i am to have known you. looking back, you were there when i was still figuring myself out, when i was experiencing a lot of my firsts! crush, love, and heartbreak (nyark hahahaha)
+
+thank you for being such a good friend to mics! :) for knowing me in ways that only the people from that era could, and for being someone i get to look back on whenever i reminisce about those days. college may know me as ella now, but for you guys, i'll always be mics.
+
+even if we don't talk as often anymore, and we're no longer updated with each other's lives, i hope you know that you're still a friend :) a friend na i'll always be happy to hear from, reminisce with, and catch up with. i may not always be around and mahirap man akong ma-reach out most of the time, pero hindi naman ibig sabihin non na i've forgotten about our friendship na, oki.
+
+you'll probably be suprised reading this because hindi naman ako ganito ka-expressive before but i guess, as we grow older, we start to realize how much the people we've met along the way have become part of our lives and sometimes we get so caught up on our own na we forget to actually tell them how much we appreciate them. hoy, wala tong pinanghuhugutan ha hahahaha, i'm just surrounded with so much love right now na i also want to share some of it with you.
+
+i hope na wherever you are now, cess, you're happy and you're also surrounded by so much love. i hope you're slowly building the life you've always wanted for yourself. if things don't go as planned, or life gets a little too heavy, i hope life still goes easy on you. i hope you always find your way back to the things and people that make you happy :)
+
+happy birthday again, cess! please know na despite the distance, you still have a friend in me. hindi man ako laging present but i'm always rooting for you! i hope we get to see each other soonn, tap mo lang ako anytime. kain tayo fishball sa taas ng bitik o isaw sa san miguel hahahahahaha. send my regards as well to mama aisah! i hope she's healthy and doing well dinnn!
+
+ALSO, nalamangan mo na ako ha, may bebe ka na raw hahahahaha. i think i deserve an update on that, ma'am. parang we have a lot of catching up to do! 😉`,
+  favoriteMemory: `one of my favorite memories with you would probably be that time we went to moa after christmas party BCHABCAJBDHBHAA solid pa rin talaga, kainis. pumuntang exited, uuwing umiiyak na.
+
++++ every uwian, sabay tayong umuuwi minsan and if we have extra money, bibili tayo ng fishball sa tapat ng bitik. alam mo as i type this, nagccrave tuloy ako ng street food HUHUHUHUHU.`,
+  photos: []
+},
+{
+  name: "dana",
+  message: `cess, cess, cess, where do i even start? 😝😝
+
+naalala mo ba nung grade 7 tapos may activity si ma'am rufi na kailangan bigyan ng handwritten letters yung mga friends? ako binigyan mo, tapos ako hindi kita nabigyan hahahaha, so i was so guilty at that time.
+
+anyway, here it is. my pambawi.
+
+happiest birthday to my favorite tomboy!!! we've been best friends for 7 years (and counting)—can you believe it??? and sa 7 years na yun, you've seen every crashout that i've had. you know me too well—isang banggit ko pa nga lang ng pangalan ng babae alam mo nang type ko e, hahaha. you don't know how grateful and proud i am to have you as my best friend. i'm very proud that i've seen you grow, and that you're still growing. you have your lapses in judgment, i have mine, and what i am proud of is kaya nating pagsabihan ang isa't isa about them.
+
+thank you for sticking around through everything—the good times, the messy ones, and all the chaos in between. i genuinely wish you nothing but the best as you step into this new year of your life. sana matupad mo lahat ng goals mo, stay healthy, and don't ever change the genuine heart that you have.
+
+to 7 years down and forever more to go. happy birthday again, cess! i love you so much!`,
+  favoriteMemory: `YUNG NAGPAGUPIT TAYO TAS UMULAN TAS PAGKALABAS NATIN NG SALON BAHA SA TAPAT PERO GUMORA PA RIN TAYO AHSGHASGAH`,
+  photos: [
+    { src: "assets/6141033631435135430 - Dana Hernando.jpg", alt: "Photo from dana" },
+    { src: "assets/b1f0ed32-f92a-454c-8629-10da3468835e - Dana Hernando.jpg", alt: "Photo from dana" }
+  ]
+},
   
   {
     name: "naning",
